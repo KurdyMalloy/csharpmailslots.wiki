@@ -1,0 +1,1 @@
+![ClassDiagram](https://github.com/KurdyMalloy/csharpmailslots/blob/master/ClassDiagram1.png)
